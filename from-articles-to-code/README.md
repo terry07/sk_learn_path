@@ -5,18 +5,21 @@ series tracks Parul Pandey's public posts and writing (LinkedIn, GitHub
 `parulnith`, parulpandey.com, Towards Data Science, plus a secondary scan of
 Substack, Kaggle and X), checked weekly. When a post is hands-on, the main
 points and the primary sources it links become a Jupyter notebook here.
+Papers that suggest a concrete experiment can also land here as notebooks.
 
 ## Notebooks
 
 | Date | Notebook | Topic | Trigger |
 | --- | --- | --- | --- |
 | 2026-12-28 | [`notebooks/2026-12-28_scikit-learn-1.10-metadata-routing.ipynb`](notebooks/2026-12-28_scikit-learn-1.10-metadata-routing.ipynb) | Metadata routing in scikit-learn 1.10: auto-request of `sample_weight` and validation sets, opting a step out, `groups` + `GroupKFold`, early stopping without leakage | Parul Pandey's LinkedIn post on metadata routing in scikit-learn 1.10, pointing to Stefanie Senger's post and the 1.10 release highlights |
+| 2026-12-31 | [`notebooks/2026-12-31_schedule-gap-co-training.ipynb`](notebooks/2026-12-31_schedule-gap-co-training.ipynb) | Schedule gap in co-training: fixed pseudo-label budget (100), batch sizes 2/5/10/25, two views, top-confidence selection, 20 seeds. Mean schedule gap 0.39% on breast cancer (possible ceiling effect) | Machnio et al., "Same Budget, Different Learner: Schedule Gap in Active Learning" ([arXiv:2612.37076](https://export.arxiv.org/abs/2612.37076)) |
 
 ## Running a notebook
 
 Each notebook states its own requirements in its first cells. For the
 2026-12-28 notebook: Python ≥ 3.12 and
-`pip install --upgrade "scikit-learn>=1.10"`. Every code cell is executed
+`pip install --upgrade "scikit-learn>=1.10"`. For the 2026-12-31 notebook:
+`pip install scikit-learn pandas matplotlib`. Every code cell is executed
 and validated before the notebook is committed.
 
 ## Layout
